@@ -9,6 +9,3 @@
 - 免費、不需登入、沒有廣告；純靜態網頁，不收集任何資料，成績只存在使用者自己的瀏覽器。
 - 不連線到任何第三方網站（字型與音檔都在網站內），可以「加入主畫面」並離線使用。
 - 字型：Marcellus、Tiro Devanagari Sanskrit，採 SIL Open Font License 1.1（見 OFL-*.txt）。
-
-## 更新網站
-修改 `index.html` 後執行 `python tools/build.py`（重新計算 CSP 雜湊、Service Worker 版本並掃描機密），再依 [DEPLOYMENT.md](DEPLOYMENT.md) 發布。

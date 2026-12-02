@@ -1,0 +1,6 @@
+# 所有文字檔一律使用 LF，確保 Windows 與 GitHub Actions（Linux）建置結果完全相同
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+*.jpg binary
+*.ico binary

@@ -2,7 +2,7 @@
    - 網頁先連網取得最新版（5 秒沒回應或離線才用快取），網站更新後下次開啟就是新版。
    - 版本＝網站內容雜湊（由 tools/build.py 寫入），更新時舊快取會被清掉。
    - 學習紀錄存在 localStorage，與這裡的快取無關，更新或清除快取都不影響紀錄。 */
-const VERSION = '1d7a64470a12';
+const VERSION = '881de763c1c2';
 const CACHE = 'yoga-chikitsa-' + VERSION;
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './marcellus.woff2', './tiro-devanagari.woff2'];
 

@@ -1,7 +1,7 @@
 {
- "name": "梵文測驗｜Bindu Yoga 一點瑜伽",
+ "name": "梵文測驗｜Bindu Yoga・一點瑜伽",
  "short_name": "梵文測驗",
- "description": "Bindu Yoga 一點瑜伽・Ashtanga 第一級序列梵文練習（免費、不需登入）",
+ "description": "Bindu Yoga・一點瑜伽｜Ashtanga 第一級序列梵文練習（免費、不需登入）",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

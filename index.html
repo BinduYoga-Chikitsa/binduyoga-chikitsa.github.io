@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7mh76Xu11e+fgxlzuE1P1K8qnmzpaFbYG8LOApYsHPI='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src data: blob:; manifest-src 'self'; worker-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-JLEBkm97r8cVBJOVIm0b3ockyLW2c04dvm1ReDJRogU='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src data: blob:; manifest-src 'self'; worker-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <style>.bfoot{margin:28px 0 22px;font-size:12.5px;line-height:1.7;opacity:.72;text-align:center}.bfoot b{font-weight:600}.bfoot .bf-logo{display:block;width:26px;height:26px;margin:0 auto 6px;color:var(--accent)}</style>
 <style>@font-face{font-family:"Marcellus";src:url(marcellus.woff2) format("woff2");font-display:swap}@font-face{font-family:"Tiro Devanagari Sanskrit";src:url(tiro-devanagari.woff2) format("woff2");font-display:swap}</style>
@@ -15,7 +15,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="梵文測驗">
 <meta name="theme-color" content="#F3EBDD">
-<title>Ashtanga 第一級序列梵文測驗｜Bindu Yoga 一點瑜伽</title>
+<title>Ashtanga 第一級序列梵文測驗｜Bindu Yoga・一點瑜伽</title>
+<meta name="description" content="Bindu Yoga・一點瑜伽｜Ashtanga 第一級序列梵文測驗：看圖選梵文、連連看與梵文發音，免費、不需登入。A little practice, a lifetime of change.">
 <style id="appStyle">
 /* Layout: one calm column (max 640px) under a sticky wooden header; cards set off only the active question. */
 :root{
@@ -279,7 +280,7 @@ h2.sec{margin:26px 0 10px}
     </div>
   </header>
   <main class="gut"><div class="col" id="app"></div></main>
-  <footer class="gut bfoot"><div class="col"><svg class="bf-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 12.6c-2.9 0-5.9 3-5.9 5.6 0 1.8 1.3 2.8 2.9 2.8 1.2 0 2-.7 3-.7s1.8.7 3 .7c1.6 0 2.9-1 2.9-2.8 0-2.6-3-5.6-5.9-5.6z"/><ellipse cx="4.9" cy="10.4" rx="1.75" ry="2.25" transform="rotate(-24 4.9 10.4)"/><ellipse cx="9" cy="5.6" rx="1.9" ry="2.45" transform="rotate(-8 9 5.6)"/><ellipse cx="15" cy="5.6" rx="1.9" ry="2.45" transform="rotate(8 15 5.6)"/><ellipse cx="19.1" cy="10.4" rx="1.75" ry="2.25" transform="rotate(24 19.1 10.4)"/></svg><b>Bindu Yoga 一點瑜伽</b>　<i>A little practice, a lifetime of change.</i><br>免費的瑜伽學習工具：不需登入、不蒐集個人資料、沒有廣告。</div></footer>
+  <footer class="gut bfoot"><div class="col"><svg class="bf-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 12.6c-2.9 0-5.9 3-5.9 5.6 0 1.8 1.3 2.8 2.9 2.8 1.2 0 2-.7 3-.7s1.8.7 3 .7c1.6 0 2.9-1 2.9-2.8 0-2.6-3-5.6-5.9-5.6z"/><ellipse cx="4.9" cy="10.4" rx="1.75" ry="2.25" transform="rotate(-24 4.9 10.4)"/><ellipse cx="9" cy="5.6" rx="1.9" ry="2.45" transform="rotate(-8 9 5.6)"/><ellipse cx="15" cy="5.6" rx="1.9" ry="2.45" transform="rotate(8 15 5.6)"/><ellipse cx="19.1" cy="10.4" rx="1.75" ry="2.25" transform="rotate(24 19.1 10.4)"/></svg><b>Bindu Yoga・一點瑜伽</b>　<i>A little practice, a lifetime of change.</i><br>免費的瑜伽學習工具：不需登入、不蒐集個人資料、沒有廣告。</div></footer>
   <div class="scrim" id="sheet" hidden>
     <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
       <h3 id="sheetTitle">分享給同學</h3>
@@ -701,7 +702,7 @@ function renderHome(){
   var ribbon=['samasthitih','viraA','trikonasana','navasana','sirsasana','utpluthih'].map(function(id){return fig(P.find(function(p){return p.id===id;}),'',{W:FRAME.Hmax*.75,H:FRAME.Hmax});}).join('');
   function bestTxt(k){k=/^m/.test(k)?k:k+hk;var v=Object.prototype.hasOwnProperty.call(best,k)?Math.round(Number(best[k])):NaN;return isFinite(v)?'<b>'+Math.max(0,Math.min(100,v))+'%</b>最佳':'<b>—</b>未挑戰';}
   app.innerHTML=
-   '<p class="eyebrow">Bindu Yoga 一點瑜伽 · Ashtanga Primary Series</p>'+
+   '<p class="eyebrow">Bindu Yoga・一點瑜伽　｜　Ashtanga Primary Series</p>'+
    '<h1><em>Yoga Chikitsa</em>第一級序列梵文測驗</h1>'+
    '<p class="lede">第一級序列又稱「瑜伽療癒」。這裡收錄 '+N+' 個體位法（含 A／B／C／D 變體），從 Samasthitih 到 Utpluthih。看圖選梵文，或看梵文選圖，每題都附梵文字根拆解'+(TTS?'，點喇叭圖示還能聽梵文發音':'')+'。</p>'+
    '<div class="ribbon" aria-hidden="true">'+ribbon+'</div>'+
@@ -905,7 +906,7 @@ function copyUrl(){
 document.getElementById('doCopy').onclick=copyUrl;
 document.getElementById('doShare').onclick=function(){
   if(navigator.share){
-    navigator.share({title:'Ashtanga 第一級序列梵文測驗｜Bindu Yoga 一點瑜伽',text:'一起練 Ashtanga 第一級序列的梵文！看圖配梵文、連連看，還有發音。',url:SHARE_URL}).catch(function(e){if(e&&e.name!=='AbortError')copyUrl();});
+    navigator.share({title:'Ashtanga 第一級序列梵文測驗｜Bindu Yoga・一點瑜伽',text:'一起練 Ashtanga 第一級序列的梵文！看圖配梵文、連連看，還有發音。',url:SHARE_URL}).catch(function(e){if(e&&e.name!=='AbortError')copyUrl();});
   } else copyUrl();
 };
 

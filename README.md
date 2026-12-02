@@ -1,6 +1,6 @@
 # Yoga Chikitsa｜Ashtanga 第一級序列梵文測驗
 
-**Bindu Yoga 一點瑜伽** — A little practice, a lifetime of change.
+**Bindu Yoga・一點瑜伽** — A little practice, a lifetime of change.
 
 網站：https://binduyoga-chikitsa.github.io/
 

@@ -93,6 +93,14 @@
 5. 到私有 repo → **Actions → 發布到公開網站 → Run workflow**，勾選確認後執行。
 6. 約 1–2 分鐘後，GitHub Pages 更新完成。使用者下次開啟網站就會拿到新版，序列和學習紀錄不受影響。
 
+## 清除以個人帳號觸發的 Pages 部署紀錄
+在公開 repo 的 **Settings → Pages** 開啟或修改設定時，GitHub 會用操作者的個人帳號立即部署一次。公開 repo 的 Actions 和部署紀錄任何人都看得到。清除方式：
+1. 到私有 repo → **Actions → 發布到公開網站 → Run workflow**，勾選「確認發布」和「內容沒有變更也重新部署」。bot 會推送一個不改任何檔案的空 commit，觸發由 bot 執行的新部署。
+2. 等新部署完成（公開 repo → **Actions** 裡新的「pages build and deployment」，觸發者是 bot）。
+3. 公開 repo → **Actions** → 觸發者是個人帳號的每一筆 run → 右上「⋯」→ **Delete workflow run**。
+4. 公開 repo 首頁右側 **Deployments → github-pages**：如果還看得到個人帳號的舊部署，可以忽略（已不是使用中的版本），或請我用 API 協助刪除。
+- 以後盡量不要再改 Pages 設定；如果改了，就再做一次以上步驟。
+
 ## 發布 workflow 會自動檢查
 - 沒勾選確認，或不是 `main`：停止，不發布。
 - 建置發現機密、或出現品牌以外的 `*.github.io` 網址：停止。
